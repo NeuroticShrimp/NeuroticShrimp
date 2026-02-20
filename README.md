@@ -1,64 +1,41 @@
-# Damian Mlynarski
+# Damian Młynarski
 
-Systems-oriented engineer with a background in chemistry and healthcare.
+Systems-oriented engineer building predictable, maintainable software.  
+Focused on Linux, reproducible environments, thoughtful system design.
 
-I build structured, production-minded software with an emphasis on architecture, data flow, and long-term maintainability.
+### Stack
 
----
+**Frontend**  
+React · TanStack (Query · Router · Table) · Next.js · TypeScript
 
-## Stack
+**Backend**  
+Go · PostgreSQL · Docker · Linux
 
-**Frontend**
+### Engineering Priorities
 
-- React
-- TanStack (Query / Router / Table)
-- Next.js
-- TypeScript
+- Explicit, typed contracts
+- Observability by design
+- Deterministic, reproducible environments
 
-**Backend**
-
-- Go
-- PostgreSQL
-- gRPC
-- Docker
-
----
-
-## What I Care About
-
-- Architecture before features
-- Measurable performance
-- Clean data contracts
-- Observability and instrumentation
-- Systems that scale predictably
-- Signal over noise
-
----
-
-## Current Focus
+### Current Focus
 
 - Frontend systems architecture
-- Typed contracts between frontend and backend
-- Metrics-driven backend design
-- Hybrid monitoring approaches (real-time + historical storage)
-- Containerized, reproducible development environments
+- Strongly typed interfaces (frontend ↔ backend)
+- Hybrid monitoring (real-time + historical)
+- Containerized development environments
 
----
+### Patterns I Use
 
-## Selected Work Themes
+- Modular frontend with clear data contracts
+- Typed API clients for predictability
+- Lightweight metrics pipelines
+- Layered Docker Compose (dev/test/prod parity)
+- Incremental changes backed by measurements
 
-- gRPC-driven Go backends with generated TypeScript clients
-- React frontends consuming strongly typed APIs
-- Prometheus-based metrics pipelines with PostgreSQL archival
-- Structured Docker Compose environments for dev/test/prod
+### Philosophy
 
----
+Good software isn’t clever.  
+It’s predictable.
 
-## Philosophy
-
-Good software is not clever.  
-It is predictable.
-
----
-
-If you're interested in architecture, performance, or well-structured systems, feel free to explore the repositories or reach out.
+Predictable systems scale.  
+Clever systems break.
